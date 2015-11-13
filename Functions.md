@@ -3,9 +3,11 @@
 Bash functions only allow you to return integer values that act as the 'exit status' for that function.
 To overcome this, Sheldon does things a little differently. If you want to assign the result of that function to a variable, you must pass that variable as the first argument into that function but prefixed with `=`. This is called a `return key`. An example might explain better:
 
+```shell
 	use Sheldon::Util::String as String
 	$String::join =NAME '/' Raj Howard Sheldon Leonard
 	echo "$NAME" # Yields 'Raj/Howard/Sheldon/Leonard'
+```
 
 The `join()` function takes in 3 arguments:
 
