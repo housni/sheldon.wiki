@@ -5,8 +5,10 @@ To overcome this, Sheldon does things a little differently. If you want to assig
 
 ```shell
 use Sheldon::Util::String as String
-$String::join =NAME '/' Raj Howard Sheldon Leonard
-echo "$NAME" # Yields 'Raj/Howard/Sheldon/Leonard'
+
+declare CAST
+$String::join =CAST '/' Raj Howard Sheldon Leonard
+echo "$CAST" # Yields 'Raj/Howard/Sheldon/Leonard'
 ```
 
 The `join()` function takes in 3 arguments:
