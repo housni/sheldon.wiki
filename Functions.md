@@ -10,7 +10,7 @@ Gets the first element in a numerically indexed array.
 
 **Usage**
 
-```shell
+```bash
 use Sheldon::Util::Array as Array
 
 declare FIRST
