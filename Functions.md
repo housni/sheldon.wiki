@@ -8,17 +8,18 @@ Gets the first element in a numerically indexed array.
 `$1` (string) - The return key prefixed with `=`.
 `$2` (array) - The array to use.
 
-`use Sheldon::Util::Array as Array`
+**Usage**
+    use Sheldon::Util::Array as Array
 
-`declare FIRST`
-`declare -a parts`
+    declare FIRST
+    declare -a parts
 
-`parts=(var www html)`
-`$Array::first =FIRST parts`
-`echo "The first element is: '${FIRST}'"`
+    parts=(var www html)
+    $Array::first =FIRST parts
+    echo "The first element is: '${FIRST}'"
 
-Output:
-The first element is: 'var'
+**Output**
+    The first element is: 'var'
 
 
 String
