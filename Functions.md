@@ -10,6 +10,7 @@ Gets the first element in a numerically indexed array.
 
 **Usage**
 
+```shell
     use Sheldon::Util::Array as Array
 
     declare FIRST
@@ -18,6 +19,7 @@ Gets the first element in a numerically indexed array.
     parts=( var www html )
     $Array::first =FIRST parts
     echo "The first element is: '${FIRST}'"
+```
 
 **Output**
 
