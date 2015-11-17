@@ -5,10 +5,12 @@ Location: https://github.com/housni/Sheldon/blob/master/util/Array.sh
 Gets the first element in a numerically indexed array.
 
 **Arguments**
+
 `$1` (string) - The return key prefixed with `=`.
 `$2` (array) - The array to use.
 
 **Usage**
+
     use Sheldon::Util::Array as Array
 
     declare FIRST
@@ -19,6 +21,7 @@ Gets the first element in a numerically indexed array.
     echo "The first element is: '${FIRST}'"
 
 **Output**
+
     The first element is: 'var'
 
 
