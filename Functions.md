@@ -15,7 +15,7 @@ Gets the first element in a numerically indexed array.
     declare FIRST
     declare -a parts
 
-    parts=(var www html)
+    parts=( var www html )
     $Array::first =FIRST parts
     echo "The first element is: '${FIRST}'"
 
@@ -24,5 +24,5 @@ Gets the first element in a numerically indexed array.
     The first element is: 'var'
 
 
-## String
-## File
+# String
+# File
