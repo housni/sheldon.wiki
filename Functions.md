@@ -11,14 +11,14 @@ Gets the first element in a numerically indexed array.
 **Usage**
 
 ```shell
-    use Sheldon::Util::Array as Array
+use Sheldon::Util::Array as Array
 
-    declare FIRST
-    declare -a parts
+declare FIRST
+declare -a parts
 
-    parts=( var www html )
-    $Array::first =FIRST parts
-    echo "The first element is: '${FIRST}'"
+parts=( var www html )
+$Array::first =FIRST parts
+echo "The first element is: '${FIRST}'"
 ```
 
 **Output**
